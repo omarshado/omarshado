@@ -1,8 +1,11 @@
-# Hi, I'm Omar Shado
+# Hi, I'm Omar
+
 
 I'm 19, a business student (commerce) in Giza, Egypt. I run paid ads, build small online stores, and I'm learning video editing. I work mostly with Egyptian and Gulf businesses.
 
+
 ## What I do
+
 
 - **Media buying:** TikTok, Facebook and Instagram ads
 - **Digital marketing**
@@ -16,7 +19,9 @@ I'm 19, a business student (commerce) in Giza, Egypt. I run paid ads, build smal
 - **Video editing:** still learning, with a few original samples below
 - **Content creation:** starting soon
 
+
 ## Work you can look at
+
 
 | Project | What it is |
 |---|---|
@@ -25,14 +30,19 @@ I'm 19, a business student (commerce) in Giza, Egypt. I run paid ads, build smal
 | [Video editing samples](https://github.com/omarshado/video-editing-samples) | Short vertical videos I made from scratch |
 | [Design samples](https://github.com/omarshado/design-samples) | Ad and poster designs |
 
+
 ## Languages
+
 
 Arabic (native), English (A2), French (beginner)
 
+
 ## Work with me
+
 
 I'm open to freelance work in media buying, store building and short video.
 WhatsApp: [+20 115 025 2142](https://wa.me/201150252142)  
 Email: Omarabdelqader1818@gmail.com
+
 
 I'm early in some of this, so I'd rather show real work than make big claims. I'm happy to make a free trial video.
